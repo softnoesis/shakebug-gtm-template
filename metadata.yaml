@@ -1,5 +1,5 @@
 homepage: "https://www.shakebug.com"
-documentation: "https://www.shakebug.com/docs/web"
+documentation: "https://www.shakebug.com/installation#web"
 versions:
   - sha: 9734d1e39b3eda8d41416eb4bda15d191796f6fa
     changeNotes: "Added official Shakebug brand logo and Softnoesis publisher metadata."
