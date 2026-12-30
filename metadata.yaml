@@ -1,6 +1,8 @@
 homepage: "https://www.shakebug.com"
 documentation: "https://www.shakebug.com/installation#web"
 versions:
+  - sha: 7f7913b9dd98259452712c6af8f34fede2409e14
+    changeNotes: "Added an option to hide the floating button on mobile phones."
   - sha: 9734d1e39b3eda8d41416eb4bda15d191796f6fa
     changeNotes: "Added official Shakebug brand logo and Softnoesis publisher metadata."
   - sha: 672a7485bc8a244a9309309c2c8b646f17a63e2e
