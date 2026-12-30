@@ -49,6 +49,21 @@ ___TEMPLATE_PARAMETERS___
   },
   {
     "type": "CHECKBOX",
+    "name": "hideButtonOnMobile",
+    "checkboxText": "Hide the Button on Mobile Phones",
+    "simpleValueType": true,
+    "defaultValue": false,
+    "enablingConditions": [
+      {
+        "paramName": "showFloatingButton",
+        "paramValue": true,
+        "type": "EQUALS"
+      }
+    ],
+    "help": "Hides the floating button in phone browsers only, where screen space is limited. Tablets and desktops keep it, and crash reporting still works on all devices."
+  },
+  {
+    "type": "CHECKBOX",
     "name": "enableCrashReporting",
     "checkboxText": "Enable Automatic Crash Reporting",
     "simpleValueType": true,
@@ -67,6 +82,7 @@ const log = require('logToConsole');
 const appKey = data.appKey;
 const showButton = data.showFloatingButton !== false;
 const enableCrash = data.enableCrashReporting !== false;
+const hideOnMobile = data.hideButtonOnMobile === true;
 
 const sdkUrl = 'https://www.shakebug.com/sdk/web/v1/shakebug.min.js';
 
@@ -74,6 +90,7 @@ const onSuccess = function() {
   callInWindow('Shakebug.init', {
     appKey: appKey,
     showFloatingButton: showButton,
+    hideButtonOnMobile: hideOnMobile,
     enableCrashReporting: enableCrash
   });
   data.gtmOnSuccess();

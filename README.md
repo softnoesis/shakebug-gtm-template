@@ -21,6 +21,7 @@ The official Google Tag Manager (GTM) community template for **[Shakebug](https:
 2. Enter your **Shakebug App Key** from your [Shakebug Dashboard](https://www.shakebug.com).
 3. Choose your configuration:
    - **Show Floating Feedback Button**: Toggle the floating feedback widget (Default: checked).
+   - **Hide the Button on Mobile Phones**: Keep the button off phone screens; tablets and desktops still show it (Default: unchecked).
    - **Enable Crash Reporting**: Automatically capture unhandled JS errors (Default: checked).
 4. Add a Trigger: **Initialization - All Pages** (or **All Pages**).
 5. Save and Publish your GTM container.
